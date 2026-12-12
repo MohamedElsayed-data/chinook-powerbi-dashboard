@@ -2,7 +2,7 @@
 
 An interactive two-page Power BI report built on the public Chinook sample database, a digital music store. It answers two questions a store manager would actually ask: what sells, and where the customers are.
 
-![Sales Overview](sales-overview.png)
+![Sales Overview](sales-overview.PNG)
 
 ## What is in it
 
@@ -12,10 +12,9 @@ An interactive two-page Power BI report built on the public Chinook sample datab
 
 **Customer Details** - a hidden drill-through page. Right-click any customer on Customers & Markets and it opens that customer's invoice list with their totals.
 
-![Customer Details](customer-details.png)
+![Customer Details](Customer-Details.PNG)
 
-![Customers and Markets](customers-markets.png)
-
+![Customers and Markets](customers-markets.PNG)
 ## What the numbers say
 
 1. **Rock carries the store.** $826.65, which is 35% of all sales. Rock, Latin and Metal together are 63%.
