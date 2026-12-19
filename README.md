@@ -1,6 +1,6 @@
 # Chinook Music Store - Power BI Dashboard
 
-An interactive two-page Power BI report built on the public Chinook sample database, a digital music store. It answers two questions a store manager would actually ask: what sells, and where the customers are.
+An interactive three-page Power BI report built on the public Chinook sample database, a digital music store. It answers two questions a store manager would actually ask: what sells, and where the customers are.
 
 ![Sales Overview](sales-overview.PNG)
 
